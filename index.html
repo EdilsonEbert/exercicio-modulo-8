@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulário de Cadastro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Cadastro</h1>
+    <form id="cadastro" novalidate>
+      <label>Nome completo
+        <input type="text" name="nome" autocomplete="name" required>
+      </label>
+      <label>E-mail
+        <input type="email" name="email" autocomplete="email" required>
+      </label>
+      <label>Telefone
+        <input type="tel" name="telefone" autocomplete="tel">
+      </label>
+
+      <label>CEP
+        <input type="text" name="cep" id="cep" inputmode="numeric" maxlength="9" placeholder="00000-000" required>
+        <small id="cep-status" role="status"></small>
+      </label>
+      <label>Logradouro
+        <input type="text" name="logradouro" id="logradouro">
+      </label>
+      <div class="row">
+        <label>Número
+          <input type="text" name="numero" id="numero">
+        </label>
+        <label>Complemento
+          <input type="text" name="complemento" id="complemento">
+        </label>
+      </div>
+      <label>Bairro
+        <input type="text" name="bairro" id="bairro">
+      </label>
+      <div class="row">
+        <label class="grow">Cidade
+          <input type="text" name="cidade" id="cidade">
+        </label>
+        <label class="uf">UF
+          <input type="text" name="uf" id="uf" maxlength="2">
+        </label>
+      </div>
+
+      <div class="actions">
+        <button type="submit">Cadastrar</button>
+        <button type="button" id="limpar" class="secondary">Limpar</button>
+      </div>
+      <p id="msg" role="status"></p>
+    </form>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
